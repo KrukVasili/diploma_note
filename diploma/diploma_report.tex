@@ -1,0 +1,36 @@
+%!TeX root = diploma_report.tex
+
+\input{../preamble}
+
+\begin{document}
+
+\input{../diploma/diploma_title}
+
+\input{../diploma/diploma_task}
+
+\input{../diploma/diploma_refer}
+
+\pagenumbering{arabic}
+\setcounter{page}{4}
+
+\input{../table_of_contents}
+
+
+
+\input{../diploma/diploma_content}
+
+% \input{../diploma/Appendix(referential)}
+% Если в тексте записки есть приложения, для добавления их в содержание, необходимо оставить следующую строку
+% Если приложений нет - данную строку добавляем в комментарий
+
+
+% Если в тексте записки есть приложения, для добавления их в содержание, необходимо оставить следующую строку
+% Если приложений нет - данную строку добавляем в комментарий
+%\input{sections/appendix}
+
+\input{../diploma/Appendix(necessarily)}
+
+%\includepdf позволяет включить в результирующий pdf документ часть другого pdf документа
+%\includepdf[pages={-}]{documents_list.pdf}
+
+\end{document}

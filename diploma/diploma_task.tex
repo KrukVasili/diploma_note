@@ -1,0 +1,254 @@
+{
+  \newgeometry{top=1.5cm,bottom=2cm,right=1.5cm,left=2.7cm,twoside}
+  \thispagestyle{empty}
+  \setlength{\parindent}{0em}
+
+  \newcommand{\lineunderscore}{\uline{\hspace*{\fill}}}
+
+  \begin{center}
+    Учреждение образования\\
+    Белорусский государственный университет\\
+    информатики и радиоэлектроники\\[0.5em]
+  
+
+  \begin{minipage}{\textwidth}
+      Кафедра интеллектуальных информационных технологий
+  \end{minipage}\\[2em]
+
+  \begin{minipage}{\textwidth}
+    \begin{flushright}
+      \begin{tabular}{@{}l@{}}
+        УТВЕРЖДАЮ\\[0.5em]
+        Заведующий кафедрой ИИТ
+      \end{tabular}\\[0.7em]
+      \underline{\hspace*{5.3em}} Д.~В. Шункевич\\ [0.5em]
+      %{\footnotesize(подпись)\hspace{1.5em}(фамилия, инициалы)}\\
+      \underline{\hspace*{1.9em}} \underline{\hspace*{7.8em}} \the\year{}~г.
+    \end{flushright}
+  \end{minipage}\\[2em]
+
+  \textbf{ЗАДАНИЕ} \\
+  \textbf{на дипломный проект}\\[1em]
+  \end{center}
+
+  \begin{flushleft}
+
+    Обучающемуся \uline{\hspace*{2em}}\uline{Крюку Василию Витальевичу}\lineunderscore \\
+    {\footnotesize\hspace{15em}(фамилия, собственное имя, отчество (если таковое имеется))}\\
+    
+    Курс \uline{4\hspace*{2em}} Учебная группа \uline{221701}\lineunderscore\\[0.5em]
+    
+    Специальность \uline{1-40 03 01 Искусственный интеллект}\lineunderscore\\[0.5em]
+
+    Тема дипломного проекта \uline{Интеллектуальная система социолингвистической}\lineunderscore \\
+    {\footnotesize\hspace{25em}(наименование темы)}\\[-0.5em]
+    \uline{адаптации текста}\lineunderscore\\[0.5em]\lineunderscore\\
+
+  Утверждена руководителем УВО \uline{БГУИР} \textnumero  \uline{252-с от 6 февраля 2026~г.}\lineunderscore\\[0.5em]
+  
+  Исходные данные к дипломному проекту: \uline{Сервер с предустановленной}\lineunderscore\\
+  \uline{операционной системой Ubuntu Server; Языки разработки Python.}\lineunderscore\\[0.5em]
+  \lineunderscore\\
+  
+  Перечень подлежащих разработке вопросов или краткое содержание расчетно-пояснительной записки: 
+  \lineunderscore\\
+  \enlargethispage{\baselineskip} % Даём LaTeX 1 строку дополнительного места
+  \uline{Введение}\lineunderscore\par
+  \uline{1 Анализ подходов к разработке интеллектуальной системы}\lineunderscore\\ 
+  \uline{социолингвистической адаптации текста}\lineunderscore\par
+  \uline{2 Проектирование архитектуры интеллектуальной системы}\lineunderscore\\ 
+  \uline{социолингвистической адаптации текста}\lineunderscore\par
+  \uline{3 Реализация интеллектуальной системы социолингвистической}\lineunderscore\\ 
+  \uline{адаптации текста}\lineunderscore\par
+  \uline{4 Экономическое обоснование разработки интеллектуальной системы}\lineunderscore\\ 
+  \uline{социолингвистической адаптации текста}\lineunderscore\par
+  \uline{Заключение}\lineunderscore\par
+  \lineunderscore\\
+  \clearpage
+  \thispagestyle{empty}
+
+  \end{flushleft}
+
+  Перечень графического материала (с точным указанием обязательных чертежей и графиков):
+  \lineunderscore\\
+  \uline{Макеты интерфейса системы --- формат А1, лист 1. }\lineunderscore\\
+  \uline{Интерфейс системы --- формат А1, лист 1. }\lineunderscore\\
+  \uline{Архитектура системы --- формат 1, лист 1. }\lineunderscore\\
+  \uline{Архитектура агентов системы --- формат А1, лист 1. }\lineunderscore\\
+  \uline{Особенности реализации системы --- формат А1, лист 1. }\lineunderscore\\
+  \uline{Аналоги системы --- формат А1, лист 1. }\lineunderscore\\
+  \lineunderscore\\
+
+  Консультанты по дипломному проекту (с указанием разделов, по которым они консультируют): \lineunderscore\\
+  \uline{Раздел 1--3 --- консультант от кафедры М.\,В.~Ковалёв}\lineunderscore\\
+  \uline{Раздел 4 --- консультант по экономической части Т.\,Л.~Слюсарь}\lineunderscore\\
+
+  Примерный календарный график выполнения дипломного проекта
+
+    \begin{tabular}{| >{\centering}m{0.05\textwidth} 
+                    | >{}m{0.50\textwidth} 
+                    | >{\centering}m{0.11\textwidth}
+                    | >{\centering\arraybackslash}m{0.24\textwidth}|}
+        \hline \textnumero \\ п/п & \centering Наименование этапа дипломного проекта & Объем этапа, \% & Срок выполнения этапа \\
+        \hline 1 & Обзор литературных источников по теме, изучение проблемной области & 10 & 09.02 -- 21.04 \\
+        \hline 3 & Определение требований к реализации & 10 & 30.03 -- 20.04 \\
+        \hline 4 & Проектирование модели системы & 25 & 10.04 -- 30.04 \\
+        \hline 5 & Разработка системы & 30 & 21.04 -- 20.05 \\
+        \hline 6 & Экономическое обоснование принятого решения, определение экономической эффективности внедрения полученных результатов & 10 & 01.05 -- 20.05 \\
+        \hline 7 & Оформление расчетно-пояснительной записки & 10 & 30.03 -- 29.05\\
+        \hline 8 & Оформление графического материала & 5 & 01.05 -- 29.05 \\
+        \hline  
+    \end{tabular}
+
+  \vspace{2em}
+
+  Дата выдачи задания \uline{9 февраля \the\year{}~г.}\lineunderscore\\
+  Срок сдачи студентом законченного дипломного проекта \uline{30 мая \the\year{}~г.}\lineunderscore\\
+
+  \begin{tabularx}{\textwidth}{@{}c c c}
+    Руководитель дипломного проекта & \uline{\hspace*{6em}} & \hspace{1.2em}\uline{М.~В.~Ковалёв\hspace{3em}}\\
+    & {\footnotesize(подпись)} & {\footnotesize(инициалы, фамилия)}\\
+  \end{tabularx}\\
+
+  Подпись обучающегося \uline{\hspace*{10em}}\\[0.5em]
+  Дата \underline{\hspace*{2em}} \underline{\hspace*{5.7em}} \the\year{}~г.
+
+  \restoregeometry
+}
+% {
+%   \newgeometry{top=1.25cm,bottom=1.25cm,right=1cm,left=2cm,twoside}
+%   \thispagestyle{empty}
+%   \setlength{\parindent}{0em}
+
+%   \newcommand{\lineunderscore}{\uline{\hspace*{\fill}}}
+
+%   \begin{center}
+%     Министерство образования Республики Беларусь\\
+%     Учреждение образования\\
+%     БЕЛОРУССКИЙ ГОСУДАРСТВЕННЫЙ УНИВЕРСИТЕТ \\
+%     ИНФОРМАТИКИ И РАДИОЭЛЕКТРОНИКИ\\[1em]
+  
+
+%   \begin{minipage}{\textwidth}
+%     \begin{flushleft}
+%       \begin{tabular}{ p{0.20\textwidth}p{0.31\textwidth}p{0.20\textwidth}p{0.20\textwidth} @{} }
+%         Факультет & ИТиУ & Кафедра & ИИТ \\
+%         Специальность   & 1-40 03 01 & Специализация & 1-40 03 01 02
+%         %1-40 03 01 01 если специализация ИГС
+%         %1-40 03 01 02 если специализация ИКТЗИ
+%       \end{tabular}
+%     \end{flushleft}
+%   \end{minipage}\\[1em]
+
+%   \begin{minipage}{\textwidth}
+%     \begin{flushright}
+%       \begin{tabular}{p{0.55\textwidth}}
+%         УТВЕРЖДАЮ \\[0.5em]
+%         \underline{\hspace*{7em}}     Зав. кафедрой \\
+        
+%         <<\underline{\hspace*{4ex}}>> \underline{\hspace*{7em}} 2020 г.
+%       \end{tabular}
+%     \end{flushright}
+%   \end{minipage}\\[1em]
+
+%   \textbf{ЗАДАНИЕ} \\
+%   \textbf{по дипломному проекту студента}
+
+%   \lineunderscore\uline{Фамилия Имя Отчество}\lineunderscore \\
+%   {\small (фамилия, имя, отчество) }
+
+%   \end{center}
+
+%   %\hspace*{2ex}
+%   1. Тема проекта: \uline{Тема диплома ...}\lineunderscore\\
+%   утверждена приказом по университету от \uline{01} \uline{апреля} 2020 г. № \uline{873}-с
+
+%   \vspace{1em}
+
+%   %\hspace*{2ex}
+%   2. Срок сдачи студентом законченного проекта: \uline{29 мая 2020}\lineunderscore
+
+%   \vspace{1em}
+
+%   %\hspace*{2ex}
+%   3. Исходные данные к проекту: 
+%   \uline{Сервер с предустановленной операционной систе\-мой Ubuntu Server; Языки разработки С++; QtCreator.}\lineunderscore\\
+% %   \lineunderscore\\
+%   \uline{\hspace*{4ex}
+%   Назначение разработки: разработать...}\lineunderscore
+% %   \\
+% %   \lineunderscore
+
+%   \vspace{1em}
+
+%   %\hspace*{2ex}
+
+%   4. Содержание пояснительной записки (перечень подлежащих разработке вопросов):
+%   \lineunderscore\\
+%   \uline{\hspace*{2ex}Введение}\lineunderscore\\
+%   \uline{\hspace*{2ex}1 Анализ ...}\lineunderscore\\
+%   \uline{\hspace*{2ex}2 Проектирование ...}\lineunderscore\\
+%   \uline{\hspace*{2ex}3 Разработка ...}\lineunderscore\\
+%   \uline{\hspace*{2ex}4 Технико-экономическое обоснование ...}\lineunderscore\\
+%   \uline{\hspace*{2ex}Заключение}\lineunderscore\\
+%   \lineunderscore\\
+%   \lineunderscore\\
+%   \lineunderscore\\
+%   \lineunderscore
+
+%   \clearpage
+%   \thispagestyle{empty}
+
+%   5. Перечень графического материала (с точным указанием обязательных чертежей):
+%   \lineunderscore\\
+%   \lineunderscore\\
+%   \lineunderscore\\
+%   \lineunderscore\\
+%   \lineunderscore\\
+%   \lineunderscore\\
+%   \lineunderscore\\
+%   \lineunderscore
+
+%   \vspace{1em}
+
+%   6. Содержание задания по технико-экономическому обоснованию.\\
+%   \uline{\hspace*{2ex}1 }\lineunderscore\\
+%   \uline{\hspace*{2ex}2 }\lineunderscore\\
+%   \uline{\hspace*{2ex}3 }\lineunderscore\\
+%   \uline{\hspace*{2ex}4 }\lineunderscore
+
+%   Задание выдал: \hfill{} \uline{\hspace*{6em}}  С.\,С.~Карпицкая 
+
+%   \vspace{1em}
+
+
+%   \begin{center}
+%     КАЛЕНДАРНЫЙ ПЛАН
+%   \end{center}
+
+%   \begin{tabular}{| >{\centering}m{0.04\textwidth} 
+%                   | >{}m{0.40\textwidth} 
+%                   | >{\centering}m{0.08\textwidth}
+%                   | >{\centering}m{0.19\textwidth}  
+%                   | >{\centering\arraybackslash}m{0.16\textwidth}|}
+%     \hline \No{} п/п & \centering Наименование этапов дипломного проекта & Объем этапа, \% & Срок выполнения этапов & Примечание \\
+%     \hline 1 & Подбор и изучение литературы & 10 & 12.02 -- 19.04 & \\
+%     \hline 2 & Изучение проблемной области, средств проектирования и разработки & 10 & 20.02 -- 19.04 & \\
+%     \hline 3 & Определение требований к реализации & 10 & 03.04 -- 18.04 & \\
+%     \hline 4 & Проектирование модели подсистемы & 15 & 28.02 -- 05.04 & \\
+%     \hline 5 & Разработка подсистемы & 30 & 05.04 -- 20.05 & \\
+%     \hline 6 & Расчет экономической эффективности проекта & 5 & 21.03 -- 02.05 & \\
+%     \hline 7 & Оформление пояснительной записки & 10 & 25.02 -- 31.05 &\\
+%     \hline 8 & Оформление графической части проекта & 10 & 01.04 -- 29.05 & \\
+%     \hline
+%   \end{tabular}
+
+%   \vspace{2em}
+
+%   Дата выдачи задания: \uline{00.00.2021~г.} \hspace{1.5ex} Руководитель \hfill{} \uline{\hspace*{4.5em}}  И.\,О.~Фамилия 
+
+%   \vspace{1em}
+%   Задание принял к исполнению \hfill{} \uline{\hspace*{4.5em}}  И.\,О.~Фамилия 
+
+%   \restoregeometry
+% }
